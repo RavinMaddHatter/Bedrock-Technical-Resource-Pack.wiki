@@ -17,11 +17,11 @@ The following table will give you the item the armor stand must be holding to sh
 |------|--------|-------|
 | [ Spawning Spheres](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | Planks| None |
 | [ Density Check area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
-| Guardian Spawn Spots | Prismarine Shard| None |
-| Turtle Egg Zombie Agro | Turtle Egg | Rotten Flesh |
-| Witch Hut Spawn Spot | Spider Eye | None |
-| Torch light area on flat | torch | None |
-| Scare Area for creepers and skeletons | gunpowder | None |
+| [Guardian Spawn Spots](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | Prismarine Shard| None |
+| [Turtle Egg Zombie Agro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | Turtle Egg | Rotten Flesh |
+| [Witch Hut Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | Spider Eye | None |
+| [Torch light area on flat](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | None |
+| [Scare Area for creepers and skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | None |
 | Spawner Areas (player range, density check, spawn volume)| String | None |
 | Entermite Agro | ender pearl | None |
 | Golem spawn area (assuming you know the bed) | Iron Ingot | Poppy |
