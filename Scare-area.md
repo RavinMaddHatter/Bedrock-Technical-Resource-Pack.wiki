@@ -1,0 +1,4 @@
+In minecraft creepers are afraid of cats and skeletons are afraid of dogs. It turns out in bedrock that there is a "scare area" and a "flee area" the "flee area" is larger than the "scare" area.  If a mob enters the "Scare" area and begin to "flee" they will path find to a block outside the "flee area". This is an important to pay attention to as mobs will "loiter" in the "flee area" until they go into the "scare" area.
+
+# How to use 
+Place the armor stand where the dog or cat will be located, place the activating item in the hand. The inner square is the "scare" area, the outer cicle is the "flee area"
