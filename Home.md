@@ -25,7 +25,7 @@ The following table will give you the item the armor stand must be holding to sh
 | [Spawner Areas](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) (player range, density check, spawn volume)| String | None |
 | [Entermite Agro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Entermite-agro) | ender pearl | None |
 | [Golem spawn area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Golumn-spawn-area) (assuming you know the bed) | Iron Ingot | Poppy |
-| Outpost spawn spot (may have 2 or 4 depending on outpost rotation) | Banner | None |
-| Sugar Cane Pattern | Sugar Cane | None |
-| Crop Water area | water bucket | None |
+| [Outpost spawn spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 2 or 4 depending on outpost rotation) | Banner | None |
+| Sugar Cane Pattern (not implemented yet) | Sugar Cane | None |
+| Crop Water area (not implemented yet)| water bucket | None |
 
