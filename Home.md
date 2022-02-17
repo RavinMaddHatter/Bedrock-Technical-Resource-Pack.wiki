@@ -22,9 +22,9 @@ The following table will give you the item the armor stand must be holding to sh
 | [Witch Hut Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | Spider Eye | None |
 | [Torch light area on flat](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | None |
 | [Scare Area for creepers and skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | None |
-| Spawner Areas (player range, density check, spawn volume)| String | None |
-| Entermite Agro | ender pearl | None |
-| Golem spawn area (assuming you know the bed) | Iron Ingot | Poppy |
+| [Spawner Areas](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) (player range, density check, spawn volume)| String | None |
+| [Entermite Agro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Entermite-agro) | ender pearl | None |
+| [Golem spawn area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Golumn-spawn-area) (assuming you know the bed) | Iron Ingot | Poppy |
 | Outpost spawn spot (may have 2 or 4 depending on outpost rotation) | Banner | None |
 | Sugar Cane Pattern | Sugar Cane | None |
 | Crop Water area | water bucket | None |
