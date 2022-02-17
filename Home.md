@@ -16,7 +16,7 @@ The following table will give you the item the armor stand must be holding to sh
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
 | [ Spawning Spheres](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | Planks| None |
-| Density Check area | Chest | None |
+| [ Density Check area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
 | Guardian Spawn Spots | Prismarine Shard| None |
 | Turtle Egg Zombie Agro | Turtle Egg | Rotten Flesh |
 | Witch Hut Spawn Spot | Spider Eye | None |
