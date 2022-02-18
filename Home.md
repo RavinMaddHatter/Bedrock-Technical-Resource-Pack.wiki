@@ -24,7 +24,7 @@ The following table will give you the item the armor stand must be holding to sh
 | [Scare Area for creepers and skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | None |
 | [Spawner Areas](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) (player range, density check, spawn volume)| String | None |
 | [Enterman teleport distance](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender pearl | None |
-| [Village info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Golumn-spawn-area) (assuming you know the bed) | Iron Ingot | Poppy |
+| [Village info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) (assuming you know the bed) | Iron Ingot | Poppy |
 | [Outpost spawn spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 2 or 4 depending on outpost rotation) | Banner | None |
 | [Sugar Cane Pattern](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | Sugar Cane | None |
 | Crop Water area (not implemented yet)| water bucket | None |
