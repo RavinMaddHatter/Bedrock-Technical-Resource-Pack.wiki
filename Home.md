@@ -27,5 +27,5 @@ The following table will give you the item the armor stand must be holding to sh
 | [Village Info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) (assuming you know the bed) | Iron Ingot | Poppy |
 | [Outpost Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 1, 2 or 4 spots depending on outpost rotation) | Banner | None |
 | [Sugar Cane Pattern](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | Sugar Cane | None |
-| Crop Water Area (not implemented yet)| Water Bucket | None |
+| Crop Water Area (not implemented yet)| Water Bucket | Wheat Seeds |
 | Spider Block Pattern | Spider Eye | None |
