@@ -16,16 +16,16 @@ The following table will give you the item the armor stand must be holding to sh
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
 | [ Spawning Spheres](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | Planks| None |
-| [ Density Check area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
+| [ Density Check Area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
 | [Guardian Spawn Spots](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | Prismarine Shard| None |
-| [Turtle Egg Zombie Agro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | Turtle Egg | Rotten Flesh |
-| [Witch Hut Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | Spider Eye | None |
-| [Torch light area on flat](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | None |
-| [Scare Area for creepers and skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | None |
+| [Turtle Egg Zombie Aggro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | Turtle Egg | Rotten Flesh |
+| [Witch Hut Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | Sugar | None |
+| [Torch Light Area On Flat](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | Torch | None |
+| [Scare Area For Creepers and Skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | Gunpowder | None |
 | [Spawner Areas](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) (player range, density check, spawn volume)| String | None |
-| [Enterman teleport distance](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender pearl | None |
-| [Village info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) (assuming you know the bed) | Iron Ingot | Poppy |
-| [Outpost spawn spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 2 or 4 depending on outpost rotation) | Banner | None |
+| [Enterman Teleport Distance](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | Ender Pearl | None |
+| [Village Info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) (assuming you know the bed) | Iron Ingot | Poppy |
+| [Outpost Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 1, 2 or 4 spots depending on outpost rotation) | Banner | None |
 | [Sugar Cane Pattern](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | Sugar Cane | None |
-| Crop Water area (not implemented yet)| water bucket | None |
-| Spider block pattern | TBD | None |
+| Crop Water Area (not implemented yet)| Water Bucket | None |
+| Spider Block Pattern | Spider Eye | None |
