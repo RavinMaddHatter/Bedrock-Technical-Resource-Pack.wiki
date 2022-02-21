@@ -15,6 +15,7 @@ The following table will give you the item the armor stand must be holding to sh
 
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
+| [ 1. Buried Treasure Location ]() | filled_map | - | 
 | [ Spawning Spheres](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | Planks| None |
 | [ Density Check Area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
 | [Guardian Spawn Spots](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | Prismarine Shard| None |
