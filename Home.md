@@ -22,7 +22,7 @@ The following table will give you the item the armor stand must be holding to sh
 | [ 5. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender_pearl | - |
 | [ 6. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | chest | - |
 | [ 7. Illager Targeting Radii ]() | crossbow | - |
-| [ 8. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower |
+| [ 8. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower (poppy) |
 | [ 9. Outpost Spawn Spots (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
 | [ 10. Scare Area For Creepers and Skeletons ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | - |
 | [ 11. Simulation Distances ]() | stick | - |
