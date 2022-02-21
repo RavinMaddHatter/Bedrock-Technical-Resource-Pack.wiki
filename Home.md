@@ -15,22 +15,22 @@ The following table will give you the item the armor stand must be holding to sh
 
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
-| [ 1. Buried Treasure Location ]() | filled_map | - | 
+| [ 1. Buried Treasure Location ]() | filled_map | - |
 | [ 2. Chunk Lines Around Player ]() | firework_rocket | nautilus_shell |
-| [ 3. Crop Water Area ]() | water_bucket | - |
+| [ 3. Crop Watering Area ]() | water_bucket | - |
 | [ 4. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check) | prismarine_shard | - |
 | [ 5. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender_pearl | - |
 | [ 6. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | chest | - |
-| [ 7. Illager Targeting Radius ]() | crossbow | - |
-| [ 8. Outpost Spawn Spot (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
-| [ 9. Scare Area For Creepers and Skeletons ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | - |
-| [ 10. Simulation Distance ]() | stick | - |
-| [ 11. Slime Chunk Markers ]() | nautilus_shell | - |
-| [ 12. Spawn Sphere ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | planks | - |
-| [ 13. Spawner Areas (player range, density check, spawn volume) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) | string | - |
-| [ 14. Spider Block Pattern ]() | spider_eye | - |
-| [ 15. Sugar Cane Pattern ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | sugar_cane | - |
-| [ 16. Torch Light Area On Flat ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | - |
-| [ 17. Turtle Egg Zombie Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | turtle_egg | rotten_flesh |
-| [ 18. Village Info (assuming you know the bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower |
+| [ 7. Illager Targeting Radii ]() | crossbow | - |
+| [ 8. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower |
+| [ 9. Outpost Spawn Spots (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
+| [ 10. Scare Area For Creepers and Skeletons ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | - |
+| [ 11. Simulation Distances ]() | stick | - |
+| [ 12. Slime Chunk Markers ]() | nautilus_shell | - |
+| [ 13. Spawn Sphere ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | planks | - |
+| [ 14. Spawner Areas (player range, density check, spawn volume) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) | string | - |
+| [ 15. Spider Block Pattern ]() | spider_eye | - |
+| [ 16. Sugar Cane Pattern ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | sugar_cane | - |
+| [ 17. Torch Light Area On Flat ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | - |
+| [ 18. Turtle Egg Zombie Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | turtle_egg | rotten_flesh |
 | [ 19. Witch Hut Spawn Spot ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | sugar | - |
