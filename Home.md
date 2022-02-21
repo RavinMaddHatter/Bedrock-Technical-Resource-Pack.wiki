@@ -16,17 +16,21 @@ The following table will give you the item the armor stand must be holding to sh
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
 | [ 1. Buried Treasure Location ]() | filled_map | - | 
-| [ Spawning Spheres](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | Planks| None |
-| [ Density Check Area](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check)  | Chest | None |
-| [Guardian Spawn Spots](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | Prismarine Shard| None |
-| [Turtle Egg Zombie Aggro](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | Turtle Egg | Rotten Flesh |
-| [Witch Hut Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | Sugar | None |
-| [Torch Light Area On Flat](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | Torch | None |
-| [Scare Area For Creepers and Skeletons](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | Gunpowder | None |
-| [Spawner Areas](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) (player range, density check, spawn volume)| String | None |
-| [Enterman Teleport Distance](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | Ender Pearl | None |
-| [Village Info](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) (assuming you know the bed) | Iron Ingot | Poppy |
-| [Outpost Spawn Spot](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) (may have 1, 2 or 4 spots depending on outpost rotation) | Banner | None |
-| [Sugar Cane Pattern](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | Sugar Cane | None |
-| Crop Water Area (not implemented yet)| Water Bucket | Wheat Seeds |
-| Spider Block Pattern | Spider Eye | None |
+| [ 2. Chunk Lines Around Player ]() | firework_rocket | nautilus_shell |
+| [ 3. Crop Water Area ]() | water_bucket | - |
+| [ 4. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check) | prismarine_shard | - |
+| [ 5. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender_pearl | - |
+| [ 6. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | chest | - |
+| [ 7. Illager Targeting Radius ]() | crossbow | - |
+| [ 8. Outpost Spawn Spot (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
+| [ 9. Scare Area For Creepers and Skeletons ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | - |
+| [ 10. Simulation Distance ]() | stick | - |
+| [ 11. Slime Chunk Markers ]() | nautilus_shell | - |
+| [ 12. Spawn Sphere ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawn-Spheres) | planks | - |
+| [ 13. Spawner Areas (player range, density check, spawn volume) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) | string | - |
+| [ 14. Spider Block Pattern ]() | spider_eye | - |
+| [ 15. Sugar Cane Pattern ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | sugar_cane | - |
+| [ 16. Torch Light Area On Flat ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | - |
+| [ 17. Turtle Egg Zombie Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | turtle_egg | rotten_flesh |
+| [ 18. Village Info (assuming you know the bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower |
+| [ 19. Witch Hut Spawn Spot ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | sugar | - |
