@@ -31,6 +31,6 @@ The following table will give you the item the armor stand must be holding to sh
 | [ 14. Spawner Areas (player range, density check, spawn volume) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Spawner-info) | string | - |
 | [ 15. Spider Block Pattern ]() | spider_eye | - |
 | [ 16. Sugar Cane Pattern ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Sugar-cane-pattern) | sugar_cane | - |
-| [ 17. Torch Light Area On Flat ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | - |
+| [ 17. Torch Light Area (horizontal) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Torch-light) | torch | - |
 | [ 18. Turtle Egg Zombie Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Turtle-Egg-Agro) | turtle_egg | rotten_flesh |
 | [ 19. Witch Hut Spawn Spot ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Witch-hut-spaw-spots) | sugar | - |
