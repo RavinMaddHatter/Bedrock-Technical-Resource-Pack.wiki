@@ -17,10 +17,10 @@ The following table will give you the item the armor stand must be holding to sh
 |------|--------|-------|
 | [ 01. Buried Treasure Location ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/01.-Buried-Treasure-Location) | filled_map | - |
 | [ 02. Chunk Lines Around Player ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/02.-Chunk-Lines-Around-Player) | firework_rocket | nautilus_shell |
-| [ 03. Crop Watering Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/03.-Crop-Watering-Area) | water_bucket | - |
-| [ 04. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/04.-Density-Check-Area) | prismarine_shard | - |
+| [ 03. Crop Watering Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/03.-Crop-Watering-Area) | water_bucket | wheat_seeds |
+| [ 04. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/04.-Density-Check-Area) | chest | - |
 | [ 05. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/05.-Enderman-Aggro-to-Endermite-Radius,-and-Enderman-Teleport-Cube) | ender_pearl | - |
-| [ 06. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/06.-Guardian-Spawn-Spots) | chest | - |
+| [ 06. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/06.-Guardian-Spawn-Spots) | prismarine_shard | - |
 | [ 07. Illager Targeting Radii ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/07.-Illager-Targeting-Radii) | crossbow | - |
 | [ 08. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/08.-Iron-Golem-Spawn-Area-and-Village-Boundary) | iron_ingot | red_flower (poppy) |
 | [ 09. Outpost Spawn Spots (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/09.-Outpost-Spawn-Spots) | banner | - |
