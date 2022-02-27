@@ -15,15 +15,15 @@ The following table will give you the item the armor stand must be holding to sh
 
 | Mode | Item 1 | Item 2|
 |------|--------|-------|
-| [ 1. Buried Treasure Location ]() | filled_map | - |
-| [ 2. Chunk Lines Around Player ]() | firework_rocket | nautilus_shell |
-| [ 3. Crop Watering Area ]() | water_bucket | - |
-| [ 4. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check) | prismarine_shard | - |
-| [ 5. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender_pearl | - |
-| [ 6. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | chest | - |
-| [ 7. Illager Targeting Radii ]() | crossbow | - |
-| [ 8. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower (poppy) |
-| [ 9. Outpost Spawn Spots (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
+| [ 01. Buried Treasure Location ]() | filled_map | - |
+| [ 02. Chunk Lines Around Player ]() | firework_rocket | nautilus_shell |
+| [ 03. Crop Watering Area ]() | water_bucket | - |
+| [ 04. Density Check Area ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Density-Check) | prismarine_shard | - |
+| [ 05. Enderman Aggro to Endermite Radius, and Enderman Teleport Cube ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Enderman-TP) | ender_pearl | - |
+| [ 06. Guardian Spawn Spots ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Guardian-Spawn-Locations) | chest | - |
+| [ 07. Illager Targeting Radii ]() | crossbow | - |
+| [ 08. Iron Golem Spawn Area and Village Boundary (assuming you know center bed) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Village-info) | iron_ingot | red_flower (poppy) |
+| [ 09. Outpost Spawn Spots (may have 1, 2 or 4 spots depending on outpost rotation) 	 ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Raid-outposts) | banner | - |
 | [ 10. Scare Area For Creepers and Skeletons ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/Scare-area) | gunpowder | - |
 | [ 11. Simulation Distances ]() | stick | - |
 | [ 12. Slime Chunk Markers ]() | nautilus_shell | - |
