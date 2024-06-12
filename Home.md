@@ -34,4 +34,4 @@ The following table will give you the item the armor stand must be holding to sh
 | [ 17. Torch Light Area (horizontal) ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/17.-Torch-Light-Area-(horizontal)) | torch | - |
 | [ 18. Turtle Egg Zombie Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/18.-Turtle-Egg-Zombie-Aggro) | turtle_egg | rotten_flesh |
 | [ 19. Witch Hut Spawn Spot ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/19.-Witch-Hut-Spawn-Spot) | sugar | - |
-| [ 20. Snowman Aggro ]() | snowball | - |
+| [ 20. Snowman Aggro ](https://github.com/RavinMaddHatter/Bedrock-Technical-Resource-Pack/wiki/20.-Snowman-Aggro) | snowball | - |
